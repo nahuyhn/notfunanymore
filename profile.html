@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - Life RPG</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="profile-card">
+                <img src="https://ui-avatars.com/api/?name=H+A&background=00ffcc&color=000&size=128" class="avatar" alt="Avatar">
+                <div style="flex:1">
+                    <h2 id="profile-name" style="margin:0; color:#fff; text-transform:uppercase;">LOADING...</h2>
+                    <div id="profile-class" style="color: var(--text-secondary); font-size:0.9rem; margin-bottom: 5px;">...</div>
+                    <div class="total-score-box">
+                        <span style="color:#fff">LV.<span id="profile-level">0</span></span>
+                        <span style="color:#666"> | </span>
+                        <span style="color:var(--accent-color)">CP: <span id="profile-score">0</span></span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="chart-container">
+            <canvas id="statsChart"></canvas>
+        </div>
+
+        <h3 style="border-bottom: 1px solid #333; padding-bottom: 5px; color: #666; font-size: 0.9rem;">CHI TIẾT CHỈ SỐ</h3>
+        <div class="stats-grid" id="stats-grid"></div>
+        
+        <div style="height: 80px;"></div>
+    </div>
+
+    <div id="quest-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2 id="modal-title" style="margin-top:0; border-bottom:1px solid #333; padding-bottom:10px;">STAT NAME</h2>
+            
+            <div class="quest-tabs">
+                <button class="tab-btn active" id="tab-short" onclick="switchTab('daily')">DAILY</button>
+                <button class="tab-btn" id="tab-medium" onclick="switchTab('oneTime')">MILESTONE</button>
+                <button class="tab-btn danger-tab" id="tab-bad" onclick="switchTab('badHabits')">BAD HABITS</button>
+            </div>
+
+            <div id="add-quest-container" class="add-quest-box">
+                <input type="text" id="new-quest-input" placeholder="Tên nhiệm vụ..." class="input-text">
+                <input type="number" id="new-quest-xp" placeholder="Điểm" class="input-number" value="10">
+                <button class="add-btn" onclick="addNewQuest()">+</button>
+            </div>
+
+            <div id="quest-list">
+                </div>
+        </div>
+    </div>
+
+    <nav class="nav-bar">
+        <a href="index.html" class="nav-item">Xếp Hạng</a>
+        <a href="profile.html" class="nav-item active">Cá Nhân</a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Ranking - Life RPG</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 style="color: var(--accent-color); margin:0; text-shadow: 0 0 10px var(--accent-glow);">WORLD SERVER</h1>
+            <p style="color: #666; margin-top:5px">Bảng xếp hạng sức mạnh toàn cầu</p>
+        </header>
+
+        <table class="leaderboard-table">
+            <thead>
+                <tr>
+                    <th width="15%">RANK</th>
+                    <th width="55%">PLAYER</th>
+                    <th width="30%" style="text-align:right">POWER</th>
+                </tr>
+            </thead>
+            <tbody id="leaderboard-list">
+                </tbody>
+        </table>
+        
+        <div style="height: 60px;"></div>
+    </div>
+
+    <nav class="nav-bar">
+        <a href="index.html" class="nav-item active">Xếp Hạng</a>
+        <a href="profile.html" class="nav-item">Cá Nhân</a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
